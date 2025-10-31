@@ -1,6 +1,6 @@
 Ce projet est un mini-projet académique développé en Python permettant de comprendre les bases nécessaires en python et les redirections. Ce projet est un Simulateur de Livraison visant principalement à illustrer l'application de l'algorithme de Dijkstra.
 
-L'implémentation repose sur l'utilisation de plusieurs bibliothèques majeures :
+    L'implémentation repose sur l'utilisation de plusieurs bibliothèques majeures :
 
 matplotlib : Pour la visualisation graphique.
 
@@ -11,7 +11,7 @@ Tkinter : Pour le développement de l'interface utilisateur graphique (IUG).
 
 Ce projet est composé de trois fonctionnalités : 
 
-Gestion des commandes  
+    Gestion des commandes  
 • Ajout de commandes (identifiant et adresse de livraison).
 
 • Stockage des commandes dans une file d’attente FIFO.
@@ -23,9 +23,9 @@ Gestion des commandes
 Voici un extrait du code de la gestion des commandes :
 
 
-Modélisation du réseau routier
+    Modélisation du réseau routier
 
-    • Création d’un graphe pondéré représentant les lieux et les routes.
+ • Création d’un graphe pondéré représentant les lieux et les routes.
 
 • Recherche du chemin le plus court avec l’algorithme de Dijkstra.
 
@@ -33,7 +33,7 @@ Modélisation du réseau routier
 
 
 
-Gestion des livreurs
+    Gestion des livreurs
 
 • Attribution automatique des commandes aux livreurs disponibles.
 
